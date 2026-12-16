@@ -1,0 +1,195 @@
+{
+ "kit": "studio-jury-kit",
+ "v": 1,
+ "type": "scores",
+ "course": "DES 401 Graduation Studio",
+ "term": "Spring 2027",
+ "exported": "2027-03-12T16:20:00.000Z",
+ "juror": "H. Adler",
+ "scores": {
+  "p2": {
+   "aiko-brandt": {
+    "f": 86.1,
+    "c": {
+     "concept": 83.5,
+     "craft": 91.0,
+     "motion": 81.0,
+     "clarity": 90.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "The second direction was the stronger one.",
+    "t": 1806000000000
+   },
+   "clara-mendes": {
+    "f": 89.9,
+    "c": {
+     "concept": 99.0,
+     "craft": 90.5,
+     "motion": 83.0,
+     "clarity": 82.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "Strong idea, the type fights the image a little.",
+    "t": 1806000060000
+   },
+   "emil-duarte": {
+    "f": 72.0,
+    "c": {
+     "concept": 73.0,
+     "craft": 66.0,
+     "motion": 80.0,
+     "clarity": 68.5
+    },
+    "a": {
+     "process": -2.0
+    },
+    "n": "Process shows real decisions.",
+    "t": 1806000120000
+   },
+   "idris-novak": {
+    "f": 75.6,
+    "c": {
+     "concept": 76.5,
+     "craft": 72.5,
+     "motion": 80.5,
+     "clarity": 72.0
+    },
+    "a": {
+     "process": 1.0
+    },
+    "n": "Confident use of colour.",
+    "t": 1806000180000
+   },
+   "jonas-ferreira-lund": {
+    "f": 84.0,
+    "c": {
+     "concept": 84.0,
+     "craft": 78.5,
+     "motion": 92.5,
+     "clarity": 81.0
+    },
+    "a": {
+     "process": 2.0
+    },
+    "n": "",
+    "t": 1806000240000
+   },
+   "mira-castellan": {
+    "f": 84.2,
+    "c": {
+     "concept": 88.5,
+     "craft": 85.0,
+     "motion": 82.0,
+     "clarity": 78.0
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "",
+    "t": 1806000300000
+   },
+   "nora-kimathi": {
+    "f": 70.2,
+    "c": {
+     "concept": 67.0,
+     "craft": 75.0,
+     "motion": 69.5,
+     "clarity": 68.5
+    },
+    "a": {
+     "process": 2.0
+    },
+    "n": "Process shows real decisions.",
+    "t": 1806000360000
+   },
+   "ravi-solberg": {
+    "f": 76.0,
+    "c": {
+     "concept": 68.0,
+     "craft": 82.0,
+     "motion": 77.0,
+     "clarity": 78.5
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "",
+    "t": 1806000420000
+   },
+   "selin-varga": {
+    "f": 81.1,
+    "c": {
+     "concept": 78.5,
+     "craft": 81.0,
+     "motion": 80.5,
+     "clarity": 87.5
+    },
+    "a": {
+     "process": -2.0
+    },
+    "n": "",
+    "t": 1806000480000
+   },
+   "theo-marchetti": {
+    "f": 84.3,
+    "c": {
+     "concept": 91.5,
+     "craft": 75.0,
+     "motion": 87.0,
+     "clarity": 84.0
+    },
+    "a": {
+     "process": 1.0
+    },
+    "n": "The second direction was the stronger one.",
+    "t": 1806000540000
+   },
+   "tomas-okafor": {
+    "f": 74.4,
+    "c": {
+     "concept": 72.5,
+     "craft": 69.5,
+     "motion": 79.0,
+     "clarity": 80.5
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "",
+    "t": 1806000600000
+   },
+   "yara-lindqvist": {
+    "f": 77.9,
+    "c": {
+     "concept": 77.5,
+     "craft": 81.0,
+     "motion": 78.0,
+     "clarity": 72.5
+    },
+    "a": {
+     "process": 1.0
+    },
+    "n": "",
+    "t": 1806000660000
+   },
+   "zeynep-arvidsson": {
+    "f": 76.1,
+    "c": {
+     "concept": 75.0,
+     "craft": 79.5,
+     "motion": 73.0,
+     "clarity": 76.5
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "Clear system, could be pushed further.",
+    "t": 1806000720000
+   }
+  }
+ }
+}

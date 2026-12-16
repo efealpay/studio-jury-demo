@@ -1,0 +1,195 @@
+{
+ "kit": "studio-jury-kit",
+ "v": 1,
+ "type": "scores",
+ "course": "DES 401 Graduation Studio",
+ "term": "Spring 2027",
+ "exported": "2027-03-12T16:20:00.000Z",
+ "juror": "S. Moreau",
+ "scores": {
+  "p2": {
+   "aiko-brandt": {
+    "f": 91.0,
+    "c": {
+     "concept": 93.0,
+     "craft": 92.5,
+     "motion": 90.5,
+     "clarity": 85.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "",
+    "t": 1806000000000
+   },
+   "clara-mendes": {
+    "f": 91.5,
+    "c": {
+     "concept": 99.0,
+     "craft": 88.0,
+     "motion": 88.0,
+     "clarity": 89.0
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "Presentation was hard to follow.",
+    "t": 1806000060000
+   },
+   "emil-duarte": {
+    "f": 77.1,
+    "c": {
+     "concept": 69.0,
+     "craft": 78.0,
+     "motion": 88.5,
+     "clarity": 72.5
+    },
+    "a": {
+     "process": -2.0
+    },
+    "n": "The second direction was the stronger one.",
+    "t": 1806000120000
+   },
+   "idris-novak": {
+    "f": 82.2,
+    "c": {
+     "concept": 81.0,
+     "craft": 91.5,
+     "motion": 73.0,
+     "clarity": 81.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "",
+    "t": 1806000180000
+   },
+   "jonas-ferreira-lund": {
+    "f": 86.3,
+    "c": {
+     "concept": 86.5,
+     "craft": 86.0,
+     "motion": 84.5,
+     "clarity": 89.5
+    },
+    "a": {
+     "process": 2.0
+    },
+    "n": "",
+    "t": 1806000240000
+   },
+   "mira-castellan": {
+    "f": 88.5,
+    "c": {
+     "concept": 92.5,
+     "craft": 86.5,
+     "motion": 81.5,
+     "clarity": 96.5
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "",
+    "t": 1806000300000
+   },
+   "nora-kimathi": {
+    "f": 77.8,
+    "c": {
+     "concept": 82.5,
+     "craft": 76.0,
+     "motion": 79.0,
+     "clarity": 70.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "Clear system, could be pushed further.",
+    "t": 1806000360000
+   },
+   "ravi-solberg": {
+    "f": 77.0,
+    "c": {
+     "concept": 72.0,
+     "craft": 82.0,
+     "motion": 76.5,
+     "clarity": 77.5
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "The second direction was the stronger one.",
+    "t": 1806000420000
+   },
+   "selin-varga": {
+    "f": 88.3,
+    "c": {
+     "concept": 93.0,
+     "craft": 85.5,
+     "motion": 89.5,
+     "clarity": 82.5
+    },
+    "a": {
+     "process": 1.0
+    },
+    "n": "",
+    "t": 1806000480000
+   },
+   "theo-marchetti": {
+    "f": 91.5,
+    "c": {
+     "concept": 96.0,
+     "craft": 86.5,
+     "motion": 94.5,
+     "clarity": 87.5
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "",
+    "t": 1806000540000
+   },
+   "tomas-okafor": {
+    "f": 81.2,
+    "c": {
+     "concept": 77.0,
+     "craft": 82.0,
+     "motion": 82.0,
+     "clarity": 87.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "",
+    "t": 1806000600000
+   },
+   "yara-lindqvist": {
+    "f": 83.6,
+    "c": {
+     "concept": 80.5,
+     "craft": 86.5,
+     "motion": 81.5,
+     "clarity": 87.5
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "",
+    "t": 1806000660000
+   },
+   "zeynep-arvidsson": {
+    "f": 82.3,
+    "c": {
+     "concept": 83.5,
+     "craft": 82.0,
+     "motion": 82.5,
+     "clarity": 80.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "Process shows real decisions.",
+    "t": 1806000720000
+   }
+  }
+ }
+}

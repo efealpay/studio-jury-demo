@@ -1,0 +1,167 @@
+{
+ "kit": "studio-jury-kit",
+ "v": 1,
+ "type": "scores",
+ "course": "DES 401 Graduation Studio",
+ "term": "Spring 2027",
+ "exported": "2027-03-12T16:20:00.000Z",
+ "juror": "K. Tanaka",
+ "scores": {
+  "p2": {
+   "aiko-brandt": {
+    "f": 85.9,
+    "c": {
+     "concept": 88.0,
+     "craft": 78.5,
+     "motion": 91.5,
+     "clarity": 87.0
+    },
+    "a": {
+     "process": -2.0
+    },
+    "n": "",
+    "t": 1806000000000
+   },
+   "clara-mendes": {
+    "f": 93.3,
+    "c": {
+     "concept": 95.0,
+     "craft": 91.5,
+     "motion": 92.5,
+     "clarity": 95.0
+    },
+    "a": {
+     "process": 2.0
+    },
+    "n": "Process shows real decisions.",
+    "t": 1806000060000
+   },
+   "emil-duarte": {
+    "f": 81.5,
+    "c": {
+     "concept": 81.0,
+     "craft": 78.0,
+     "motion": 85.5,
+     "clarity": 83.0
+    },
+    "a": {
+     "process": -2.0
+    },
+    "n": "Strong idea, the type fights the image a little.",
+    "t": 1806000120000
+   },
+   "idris-novak": {
+    "f": 70.7,
+    "c": {
+     "concept": 66.0,
+     "craft": 74.5,
+     "motion": 74.0,
+     "clarity": 67.0
+    },
+    "a": {
+     "process": -2.0
+    },
+    "n": "Process shows real decisions.",
+    "t": 1806000180000
+   },
+   "jonas-ferreira-lund": {
+    "f": 88.0,
+    "c": {
+     "concept": 89.0,
+     "craft": 89.0,
+     "motion": 90.5,
+     "clarity": 79.5
+    },
+    "a": {
+     "process": 1.0
+    },
+    "n": "",
+    "t": 1806000240000
+   },
+   "mira-castellan": {
+    "f": 83.1,
+    "c": {
+     "concept": 85.0,
+     "craft": 82.5,
+     "motion": 79.0,
+     "clarity": 87.5
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "Presentation was hard to follow.",
+    "t": 1806000300000
+   },
+   "nora-kimathi": {
+    "f": 74.3,
+    "c": {
+     "concept": 76.0,
+     "craft": 73.0,
+     "motion": 73.0,
+     "clarity": 76.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "The second direction was the stronger one.",
+    "t": 1806000360000
+   },
+   "ravi-solberg": {
+    "f": 77.7,
+    "c": {
+     "concept": 69.5,
+     "craft": 84.5,
+     "motion": 82.0,
+     "clarity": 73.5
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "Strong idea, the type fights the image a little.",
+    "t": 1806000420000
+   },
+   "selin-varga": {
+    "f": 82.2,
+    "c": {
+     "concept": 86.0,
+     "craft": 79.0,
+     "motion": 80.5,
+     "clarity": 83.5
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "Clear system, could be pushed further.",
+    "t": 1806000480000
+   },
+   "theo-marchetti": {
+    "f": 90.0,
+    "c": {
+     "concept": 85.5,
+     "craft": 90.5,
+     "motion": 95.0,
+     "clarity": 90.0
+    },
+    "a": {
+     "process": 0.0
+    },
+    "n": "The second direction was the stronger one.",
+    "t": 1806000540000
+   },
+   "tomas-okafor": {
+    "f": 83.1,
+    "c": {
+     "concept": 86.0,
+     "craft": 78.5,
+     "motion": 84.5,
+     "clarity": 84.0
+    },
+    "a": {
+     "process": -1.0
+    },
+    "n": "",
+    "t": 1806000600000
+   }
+  }
+ }
+}
